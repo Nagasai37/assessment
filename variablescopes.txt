@@ -1,0 +1,13 @@
+'''variable scopes:
+
+
+1.local variable:variables declared inside the function '' 
+
+    eg:def test():
+    x=100
+print(x)
+
+test()
+2.gloabal variable:
+
+

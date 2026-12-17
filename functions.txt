@@ -1,0 +1,55 @@
+what is functions?
+function is a block of reusable code perform different tasks
+
+why functions?
+1.avoide repetition 
+2.improve readability
+3.easy debug
+4.modular programming
+
+#function definition
+syntax:
+def function_name(parameters):
+"""doc strings"""
+statements
+return value
+
+def-->it is a key word 
+function_name-->identifiers
+parameters--->input
+return-->output
+
+
+#function calling;
+
+function_name()
+
+eg:
+input()
+sum()
+max()
+mean()
+
+user define functions :
+we will create our own logic as per the requirements
+
+eg:
+def multiply(a,b):
+return a*b
+
+#call the function 
+multiply(2,3)
+
+#using key word argumrments:
+def sub(a,b):
+return a-b
+
+sub(b=5,a=10)
+
+3.default arguments:
+used when value is not provided
+eg:
+def student(name):
+print(f'student name is {name}")
+4.variable length arguments:
+when you dont
